@@ -1,4 +1,5 @@
 ﻿using MediatR;
+using Recetas.api.Servicio;
 using Recetas.Application.Commands;
 using Recetas.Application.Queries;
 using System;
@@ -10,6 +11,7 @@ using System.Web.Http;
 
 namespace Recetas.api.Controllers
 {
+    [JwtAuthorize]
     [RoutePrefix("api/recetas")]
     public class RecetasController : ApiController
     {
