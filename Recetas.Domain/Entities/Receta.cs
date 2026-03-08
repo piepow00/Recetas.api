@@ -25,5 +25,17 @@ namespace Recetas.Domain.Entities
             Indicaciones = nuevasIndicaciones;
         }
 
+        public static Receta Crear(int citaId, int pacienteId, int medicoId, string indicaciones)
+        {
+            return new Receta
+            {
+                CitaId = citaId,
+                PacienteId = pacienteId,
+                MedicoId = medicoId,
+                FechaCreacion = DateTime.Now,
+                Indicaciones = indicaciones,
+                Estado = EstadoReceta.Activa
+            };
+        }
     }
 }

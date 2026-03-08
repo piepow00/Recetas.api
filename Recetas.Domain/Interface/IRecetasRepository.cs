@@ -15,5 +15,6 @@ namespace Recetas.Domain.Interface
         Task Update(Receta receta);
         void Save();
         void Delete(int id);
+        void Add(Receta receta);
     }
 }
